@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seiscycle"
+version = "0.1.0"
+description = "2D Earthquake Sequence Simulation in a Planar Half-space"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "scipy",
+    "numba",
+    "joblib",
+    "matplotlib",
+    "h5py",
+    "netcdf4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "mypy", "black", "isort"]
+gpu = ["torch"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+
+[tool.black]
+line-length = 88
+
+[tool.isort]
+profile = "black"

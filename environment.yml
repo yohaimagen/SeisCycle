@@ -1,0 +1,22 @@
+name: seiscycle-dev
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - numba
+  - joblib
+  - matplotlib
+  - h5py
+  - netcdf4
+  - pytest
+  - mypy
+  - ipykernel
+  - black
+  - isort
+  - pytorch
+  - torchvision
+  - torchaudio
